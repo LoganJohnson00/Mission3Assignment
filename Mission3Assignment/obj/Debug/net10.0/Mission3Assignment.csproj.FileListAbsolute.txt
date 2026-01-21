@@ -1,0 +1,14 @@
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/bin/Debug/net10.0/Mission3Assignment
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/bin/Debug/net10.0/Mission3Assignment.deps.json
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/bin/Debug/net10.0/Mission3Assignment.runtimeconfig.json
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/bin/Debug/net10.0/Mission3Assignment.dll
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/bin/Debug/net10.0/Mission3Assignment.pdb
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.AssemblyInfoInputs.cache
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.AssemblyInfo.cs
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.csproj.CoreCompileInputs.cache
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.dll
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/refint/Mission3Assignment.dll
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.pdb
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/Mission3Assignment.genruntimeconfig.cache
+/Users/loganjohnson/RiderProjects/Mission3Assignment/Mission3Assignment/obj/Debug/net10.0/ref/Mission3Assignment.dll
